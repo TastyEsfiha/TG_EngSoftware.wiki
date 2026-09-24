@@ -8,6 +8,8 @@ Diagrama de uso:
 
 <img width="637" height="900" alt="caso_de_uso" src="https://github.com/user-attachments/assets/a4a2708d-96bd-4f97-812a-71edbd4ad627" />
 
+
+
 Especificação de casos de uso:
 
 Bruno Hatisuka - 10771376
