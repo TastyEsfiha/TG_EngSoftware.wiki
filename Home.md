@@ -1,8 +1,16 @@
+Grupo:
+
+Bruno Hatisuka - 10771376
+Felipe Carvalho - 10771389
+Henrique Carvalho - 10771407
+
 Diagrama de uso:
 
 <img width="650" height="686" alt="CasoDeUso2" src="https://github.com/user-attachments/assets/bdf3065b-147e-4b9e-b672-e28a9c06cbea" />
 
 Especificação de casos de uso:
+
+Bruno Hatisuka - 10771376
 
 <img width="637" height="396" alt="image" src="https://github.com/user-attachments/assets/d59ba438-4a50-4474-a0f0-c85c5132943c" />
 
@@ -23,6 +31,8 @@ Dados inválidos ou incompletos:
 - Sistema informa o bibliotecário.
 - Bibliotecário corrige os dados.
 - Sistema realiza o cadastro.
+
+Felipe Carvalho - 10771389
 
 <img width="645" height="397" alt="image" src="https://github.com/user-attachments/assets/ee4f0206-7e92-435b-99eb-7cd7a7cbbc48" />
 
@@ -49,6 +59,8 @@ Adicionar comentário:
 - Leitor escreve o comentário.
 - Sistema salva o comentário.
 - Leitor continua a leitura.
+
+Henrique Carvalho - 10771407
 
 <img width="638" height="397" alt="image" src="https://github.com/user-attachments/assets/8fc5f04d-d974-45ae-9454-196cf0423391" />
 
