@@ -6,7 +6,7 @@ Grupo:
 
 Diagrama de uso:
 
-<img width="650" height="686" alt="CasoDeUso2" src="https://github.com/user-attachments/assets/bdf3065b-147e-4b9e-b672-e28a9c06cbea" />
+<img width="578" height="834" alt="caso_de_uso (1)" src="https://github.com/user-attachments/assets/c702bb3c-7658-471e-b41f-288dfc8d0303" />
 
 Especificação de casos de uso:
 
